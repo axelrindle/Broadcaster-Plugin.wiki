@@ -23,8 +23,10 @@ Cast:
   # Do the players need to have permission to see messages?
   NeedPermissionToSee: false
 
+  +++ NEW WITH v2.1.0 +++
   # Whether to broadcast the messages in a random order.
   Randomize: false
+  +++ --- +++
 
 # Some messages (should be self-explanatory)
 Messages:
