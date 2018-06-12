@@ -1,1 +1,1 @@
-![Logo](http://i.imgur.com/OpttTy7.png)
+![Logo](https://raw.githubusercontent.com/axelrindle/Broadcaster-Plugin/master/logo.png)
