@@ -32,7 +32,7 @@ Cast:
   PauseOnEmptyServer: false
   ### ### ### ### ### ###
 
-# Messages moved to messages.yml
+# Messages moved to files in lang/ directory
 
 # Placeholders for symbols.
 # Define as many as you want.
