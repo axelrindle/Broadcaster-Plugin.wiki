@@ -35,7 +35,6 @@ An example definiton might look like this:
     {
         "text":"Thanks for using",
         "color":"dark_green"
-   
     },
     {
         "text":" "
