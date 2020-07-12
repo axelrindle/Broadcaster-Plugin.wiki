@@ -1,7 +1,7 @@
 ## Configuration
 The following is the **config.yml** file for [Version 2.2.0](https://github.com/axelrindle/Broadcaster-Plugin/releases/tag/v2.2.0):
 
-```yaml
+```diff
 # # # # # # # # # # # # # # # # # # #
 #                                   #
 #     Broadcaster configuration     #
@@ -27,10 +27,8 @@ Cast:
   # Whether to broadcast the messages in a random order.
   Randomize: false
   
-  ### NEW WITH v2.2.0 ###
-  # Whether to pause the broadcast when no players are online.
-  PauseOnEmptyServer: false
-  ### ### ### ### ### ###
++  # Whether to pause the broadcast when no players are online.
++  PauseOnEmptyServer: false
 
 # Messages moved to files in lang/ directory
 
