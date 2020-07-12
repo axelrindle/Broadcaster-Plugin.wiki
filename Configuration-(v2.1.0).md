@@ -1,7 +1,7 @@
 ## Configuration
 The following is the **config.yml** file for [Version 2.1.0](https://github.com/axelrindle/Broadcaster-Plugin/releases/tag/v2.1.0):
 
-```yaml
+```diff
 # # # # # # # # # # # # # # # # # # #
 #                                   #
 #     Broadcaster configuration     #
@@ -24,10 +24,8 @@ Cast:
   # Do the players need to have permission to see messages?
   NeedPermissionToSee: false
 
-  ### NEW WITH v2.1.0 ###
-  # Whether to broadcast the messages in a random order.
-  Randomize: false
-  ### ### ### ### ### ###
++  # Whether to broadcast the messages in a random order.
++  Randomize: false
 
 # Some messages (should be self-explanatory)
 Messages:
