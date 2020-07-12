@@ -29,7 +29,8 @@ You may use a [generator like minecraft.tools](https://minecraft.tools/en/tellra
 
 An example definiton might look like this:
 
-```json
+```json5
+// FIXME: currently not working
 [
     "",
     {
