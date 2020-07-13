@@ -1,3 +1,7 @@
+:construction: **Please note**: Specifications on this page are subject to change until release. :construction:
+
+----
+
 With [vUNRELEASED]() support for JSON formatted messages has been added. To broadcast such messages follow these steps:
 
 #### 1. Add an entry to the `messages.yml` file
