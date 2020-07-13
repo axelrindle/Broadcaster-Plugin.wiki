@@ -59,3 +59,5 @@ An example definiton might look like this:
     }
 ]
 ```
+
+**Warning: Please make sure the JSON definition you use is compatible with the used Spigot version. See issue [#21](https://github.com/axelrindle/Broadcaster-Plugin/issues/21) for details.**
