@@ -30,7 +30,17 @@ Cast:
 +  # Whether to pause the broadcast when no players are online.
 +  PauseOnEmptyServer: false
 
-# Messages moved to files in lang/ directory
++# Messages moved to files in lang/ directory
+-# Some messages (should be self-explanatory)
+-Messages:
+-  Started: "&aThe Broadcast was successfully started."
+-  Stopped: "&aThe Broadcast was successfully stopped."
+-  AlreadyRunning: "&cThe Broadcast is already running!"
+-  AlreadyStopped: "&cThe Broadcast was already stopped!"
+-  Starting: "&6Trying to start the Broadcast..."
+-  ReloadStopped: "&cBroadcast stopped because of reload!"
+-  NoPermission: "&cYou don't have permission to do that!"
+-  Arguments: "&cToo few arguments!"
 
 # Placeholders for symbols.
 # Define as many as you want.
