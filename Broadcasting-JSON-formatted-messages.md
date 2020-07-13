@@ -1,4 +1,6 @@
-:construction: **Please note**: Specifications on this page are subject to change until release. :construction:
+| [Status](https://github.com/axelrindle/Broadcaster-Plugin/wiki#symbols) | :construction: |
+| ---- | ---- |
+| Message | **Please note**: The definition of JSON message is still WIP. |
 
 ----
 
