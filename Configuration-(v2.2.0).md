@@ -1,4 +1,3 @@
-## Configuration
 The following is the **config.yml** file for [Version 2.2.0](https://github.com/axelrindle/Broadcaster-Plugin/releases/tag/v2.2.0):
 
 ```diff
