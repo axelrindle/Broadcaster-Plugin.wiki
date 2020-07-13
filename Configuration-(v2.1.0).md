@@ -1,5 +1,8 @@
 | [Status](https://github.com/axelrindle/Broadcaster-Plugin/wiki#symbols) | :heavy_check_mark: |
 | ---- | ---- |
+| Message | / |
+
+----
 
 The following is the **config.yml** file for [Version 2.1.0](https://github.com/axelrindle/Broadcaster-Plugin/releases/tag/v2.1.0):
 
