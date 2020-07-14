@@ -1,10 +1,10 @@
-| [Status](https://github.com/axelrindle/Broadcaster-Plugin/wiki#symbols) | :construction: |
+| [Status](https://github.com/axelrindle/Broadcaster-Plugin/wiki#symbols) | :orange_circle: |
 | ---- | ---- |
-| Message | **Please note**: The definition of JSON message is still WIP. |
+| Message | / |
 
 ----
 
-With [vUNRELEASED]() support for JSON formatted messages has been added. To broadcast such messages follow these steps:
+With [v2.3.0](https://github.com/axelrindle/Broadcaster-Plugin/releases/tag/v2.3.0) support for JSON formatted messages has been added. To broadcast such messages follow these steps:
 
 #### 1. Add an entry to the `messages.yml` file
 A `JSON formatted message` is identified by the following entry:
