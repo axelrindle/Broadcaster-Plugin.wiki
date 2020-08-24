@@ -17,7 +17,8 @@ The following is the **config.yml** file for [Version 2.2.0](https://github.com/
 Cast:
 
   # The prefix for all messages (e.g. "&b[&3Info&b] >" )
-  Prefix: "&b[&3Info&b] > "
+-  Prefix: "&b[&3Info&b] > "
++  Prefix: "&b[&3Info&b] >"
 
   # The interval in which the messages should be broadcasted.
   # Value in seconds (60 = 1 minute)
