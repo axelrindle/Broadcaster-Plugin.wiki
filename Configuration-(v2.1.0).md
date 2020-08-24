@@ -1,6 +1,6 @@
-| [Status](https://github.com/axelrindle/Broadcaster-Plugin/wiki#symbols) | :heavy_check_mark: |
+| [Status](https://github.com/axelrindle/Broadcaster-Plugin/wiki#symbols) | :zzz: |
 | ---- | ---- |
-| Message | / |
+| Message | This configuration file is outdated. |
 
 ----
 
