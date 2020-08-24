@@ -4,7 +4,7 @@
 
 ----
 
-The following is the **config.yml** file for [Version 2.1.0](https://github.com/axelrindle/Broadcaster-Plugin/releases/tag/v2.1.0):
+The following is the [config.yml](https://github.com/axelrindle/Broadcaster-Plugin/blob/v2.1.0/src/main/resources/config.yml) file for [Version 2.1.0](https://github.com/axelrindle/Broadcaster-Plugin/releases/tag/v2.1.0):
 
 ```diff
 # # # # # # # # # # # # # # # # # # #
